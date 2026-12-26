@@ -6,7 +6,7 @@ Bạn hỏi, Tin Khoai chạy thử, rồi để hết kết quả ở đây. C�
 
 | Số | Câu hỏi | Kết quả ngắn | Chạy lại |
 |---|---|---|---|
-| [001](thu/001-whisper-im-lang) | Cho AI chép lời nghe im lặng thì nó ghi gì? | 4 trên 4 đoạn tiếng Việt ra cùng một câu không ai nói. Tắt mốc giờ thì câu đó đổi tên kênh. Bật bộ lọc giọng nói thì 8 trên 8 lần để trống. | `run.sh` |
+| [001](thu/001-whisper-im-lang) | Cho AI chép lời nghe im lặng thì nó ghi gì? | Ở chế độ tiếng Việt, 4 trên 4 lần ra cùng một câu không ai nói. Tắt mốc giờ thì tên kênh trong câu đó đổi ở 3 trên 4 lần. Bật bộ lọc giọng nói thì 8 trên 8 lần để trống. | `run.sh` |
 | [002](thu/002-sua-tung-not) | Sửa đúng một nốt trong nhạc AI được không? | 46 nốt trong 13 bài, 25 nốt qua cả hai phép đo bằng máy. | [note-edit-bench](https://github.com/technoob05/note-edit-bench) |
 
 ## Thách Tin Khoai
