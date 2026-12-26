@@ -18,6 +18,8 @@ Bốn tệp dài 30 giây, không có tiếng người: im lặng, tiếng rè, 
 
 Lần thử ngày 23/12 chỉ có cách mặc định và bật bộ lọc. Ngày 26/12 chạy lại thì hai cách đó ra y như cũ. Cách tắt mốc giờ là phát hiện thêm lúc chạy lại: đổi một nút mà câu bịa đổi tên kênh.
 
+La La School và Ghiền Mì Gõ là tên do máy tự viết ra. Hai kênh này không liên quan tới lần thử.
+
 Bản thô: `ket-qua.txt`.
 
 ## Chưa biết
